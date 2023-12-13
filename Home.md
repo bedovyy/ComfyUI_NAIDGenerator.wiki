@@ -1,1 +1,3 @@
-Welcome to the ComfyUI_NAIDGenerator wiki!
+# Usage
+- [Examples](../Examples)
+  - [Face inpainting](../Examples#face-inpainting)
