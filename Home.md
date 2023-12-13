@@ -1,3 +1,3 @@
 # Usage
-- [Examples](../Examples)
-  - [Face inpainting](../Examples#face-inpainting)
+- [Examples](wiki/Examples)
+  - [Face inpainting](wiki/Examples#face-inpainting)
